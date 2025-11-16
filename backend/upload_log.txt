@@ -1,0 +1,275 @@
+[2024-12-11 19:55:38] Upload script started
+[2024-12-11 19:55:38] Database connection established
+[2024-12-11 19:55:38] Received POST data: Array
+(
+    [name] => Momos
+    [address] => 
+)
+
+[2024-12-11 19:55:38] Received FILES data: Array
+(
+    [image] => Array
+        (
+            [name] => sampleimg1.jpg
+            [full_path] => sampleimg1.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php8BB4.tmp
+            [error] => 0
+            [size] => 1138816
+        )
+
+)
+
+[2024-12-11 19:55:38] Original filename: sampleimg1.jpg
+[2024-12-11 19:55:38] Generated filename: 6759e02a9274e_sampleimg1.jpg
+[2024-12-11 19:55:38] Target file path: uploads/6759e02a9274e_sampleimg1.jpg
+[2024-12-11 19:55:38] File successfully moved to uploads/6759e02a9274e_sampleimg1.jpg
+[2024-12-11 19:55:38] Image record inserted successfully
+[2024-12-11 19:55:38] Script execution completed
+[2024-12-11 19:56:49] Upload script started
+[2024-12-11 19:56:49] Database connection established
+[2024-12-11 19:56:49] Received POST data: Array
+(
+    [name] => Burger
+    [address] => 
+)
+
+[2024-12-11 19:56:49] Received FILES data: Array
+(
+    [image] => Array
+        (
+            [name] => sampleimg2.jpg
+            [full_path] => sampleimg2.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\phpA13C.tmp
+            [error] => 0
+            [size] => 722474
+        )
+
+)
+
+[2024-12-11 19:56:49] Original filename: sampleimg2.jpg
+[2024-12-11 19:56:49] Generated filename: 6759e0719eb92_sampleimg2.jpg
+[2024-12-11 19:56:49] Target file path: uploads/6759e0719eb92_sampleimg2.jpg
+[2024-12-11 19:56:49] File successfully moved to uploads/6759e0719eb92_sampleimg2.jpg
+[2024-12-11 19:56:49] Image record inserted successfully
+[2024-12-11 19:56:49] Script execution completed
+[2024-12-13 13:53:06] Upload script started
+[2024-12-13 13:53:06] Database connection established
+[2024-12-13 13:53:06] Received POST data: Array
+(
+    [name] => Momo
+    [address] => 
+)
+
+[2024-12-13 13:53:06] Received FILES data: Array
+(
+    [image] => Array
+        (
+            [name] => sampleimg2.jpg
+            [full_path] => sampleimg2.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php3DD0.tmp
+            [error] => 0
+            [size] => 722474
+        )
+
+)
+
+[2024-12-13 13:53:06] Original filename: sampleimg2.jpg
+[2024-12-13 13:53:06] Generated filename: 675c2e32ed41b_sampleimg2.jpg
+[2024-12-13 13:53:06] Target file path: uploads/675c2e32ed41b_sampleimg2.jpg
+[2024-12-13 13:53:06] File successfully moved to uploads/675c2e32ed41b_sampleimg2.jpg
+[2024-12-13 13:53:06] Image record inserted successfully
+[2024-12-13 13:53:06] Script execution completed
+[2024-12-14 15:20:59] Upload script started
+[2024-12-14 15:20:59] Database connection established
+[2024-12-14 15:20:59] Received POST data: Array
+(
+    [name] => 
+    [address] => 
+)
+
+[2024-12-14 15:20:59] Received FILES data: Array
+(
+    [image] => Array
+        (
+            [name] => sampleimg2.jpg
+            [full_path] => sampleimg2.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\phpC1C.tmp
+            [error] => 0
+            [size] => 722474
+        )
+
+)
+
+[2024-12-14 15:20:59] Original filename: sampleimg2.jpg
+[2024-12-14 15:20:59] Generated filename: 675d944b15850_sampleimg2.jpg
+[2024-12-14 15:20:59] Target file path: uploads/675d944b15850_sampleimg2.jpg
+[2024-12-14 15:20:59] File successfully moved to uploads/675d944b15850_sampleimg2.jpg
+[2024-12-14 15:20:59] Image record inserted successfully
+[2024-12-14 15:20:59] Script execution completed
+[2024-12-25 18:24:21] Upload script started
+[2024-12-25 18:24:21] Database connection established
+[2024-12-25 18:24:21] Received POST data: Array
+(
+    [name] => Momos
+    [address] => 
+)
+
+[2024-12-25 18:24:21] Received FILES data: Array
+(
+    [image] => Array
+        (
+            [name] => sampleimg1.jpg
+            [full_path] => sampleimg1.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php74D2.tmp
+            [error] => 0
+            [size] => 1138816
+        )
+
+)
+
+[2024-12-25 18:24:21] Original filename: sampleimg1.jpg
+[2024-12-25 18:24:21] Generated filename: 676c3fc5278e6_sampleimg1.jpg
+[2024-12-25 18:24:21] Target file path: uploads/676c3fc5278e6_sampleimg1.jpg
+[2024-12-25 18:24:21] File successfully moved to uploads/676c3fc5278e6_sampleimg1.jpg
+[2024-12-25 18:24:21] Image record inserted successfully
+[2024-12-25 18:24:21] Script execution completed
+[2025-06-05 17:14:45] Upload script started
+[2025-06-05 17:14:45] Database connection established
+[2025-06-05 17:14:45] Received POST data: Array
+(
+    [name] => 
+    [address] => 
+)
+
+[2025-06-05 17:14:45] Received FILES data: Array
+(
+    [image] => Array
+        (
+            [name] => InternshipAppMar.pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\php87C1.tmp
+            [error] => 0
+            [size] => 1176422
+        )
+
+)
+
+[2025-06-05 17:14:45] Original filename: InternshipAppMar.pdf
+[2025-06-05 17:14:45] Generated filename: 6841b4656b8ac_InternshipAppMar.pdf
+[2025-06-05 17:14:45] Target file path: uploads/6841b4656b8ac_InternshipAppMar.pdf
+[2025-06-05 17:14:45] File successfully moved to uploads/6841b4656b8ac_InternshipAppMar.pdf
+[2025-06-05 17:14:45] Image record inserted successfully
+[2025-06-05 17:14:45] Script execution completed
+[2025-06-05 17:15:19] Upload script started
+[2025-06-05 17:15:19] Database connection established
+[2025-06-05 17:15:19] Received POST data: Array
+(
+    [name] => ML certificate
+    [address] => 
+)
+
+[2025-06-05 17:15:19] Received FILES data: Array
+(
+    [image] => Array
+        (
+            [name] => mlcertif.pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\phpDDA.tmp
+            [error] => 0
+            [size] => 210628
+        )
+
+)
+
+[2025-06-05 17:15:19] Original filename: mlcertif.pdf
+[2025-06-05 17:15:19] Generated filename: 6841b487bada4_mlcertif.pdf
+[2025-06-05 17:15:19] Target file path: uploads/6841b487bada4_mlcertif.pdf
+[2025-06-05 17:15:19] File successfully moved to uploads/6841b487bada4_mlcertif.pdf
+[2025-06-05 17:15:19] Image record inserted successfully
+[2025-06-05 17:15:19] Script execution completed
+[2025-06-05 17:16:40] Upload script started
+[2025-06-05 17:16:40] Database connection established
+[2025-06-05 17:16:40] Received POST data: Array
+(
+    [name] => Vennela
+    [address] => 
+)
+
+[2025-06-05 17:16:40] Received FILES data: Array
+(
+    [image] => Array
+        (
+            [name] => vennyy.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php4872.tmp
+            [error] => 0
+            [size] => 134836
+        )
+
+)
+
+[2025-06-05 17:16:40] Original filename: vennyy.jpg
+[2025-06-05 17:16:40] Generated filename: 6841b4d849198_vennyy.jpg
+[2025-06-05 17:16:40] Target file path: uploads/6841b4d849198_vennyy.jpg
+[2025-06-05 17:16:40] File successfully moved to uploads/6841b4d849198_vennyy.jpg
+[2025-06-05 17:16:40] Image record inserted successfully
+[2025-06-05 17:16:40] Script execution completed
+[2025-06-15 19:39:42] Upload script started
+[2025-06-15 19:39:42] Database connection established
+[2025-06-15 19:39:42] Received POST data: Array
+(
+    [name] => myimg
+    [address] => 
+)
+
+[2025-06-15 19:39:42] Received FILES data: Array
+(
+    [image] => Array
+        (
+            [name] => vennyy.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php2145.tmp
+            [error] => 0
+            [size] => 134836
+        )
+
+)
+
+[2025-06-15 19:39:42] Original filename: vennyy.jpg
+[2025-06-15 19:39:42] Generated filename: 684f055eefa26_vennyy.jpg
+[2025-06-15 19:39:42] Target file path: uploads/684f055eefa26_vennyy.jpg
+[2025-06-15 19:39:42] File successfully moved to uploads/684f055eefa26_vennyy.jpg
+[2025-06-15 19:39:42] Image record inserted successfully
+[2025-06-15 19:39:42] Script execution completed
+[2025-06-15 19:40:54] Upload script started
+[2025-06-15 19:40:54] Database connection established
+[2025-06-15 19:40:54] Received POST data: Array
+(
+    [name] => myimg
+    [address] => 
+)
+
+[2025-06-15 19:40:54] Received FILES data: Array
+(
+    [image] => Array
+        (
+            [name] => vennyy.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\php3825.tmp
+            [error] => 0
+            [size] => 134836
+        )
+
+)
+
+[2025-06-15 19:40:54] Original filename: vennyy.jpg
+[2025-06-15 19:40:54] Generated filename: 684f05a65c21b_vennyy.jpg
+[2025-06-15 19:40:54] Target file path: uploads/684f05a65c21b_vennyy.jpg
+[2025-06-15 19:40:54] File successfully moved to uploads/684f05a65c21b_vennyy.jpg
+[2025-06-15 19:40:54] Image record inserted successfully
+[2025-06-15 19:40:54] Script execution completed
